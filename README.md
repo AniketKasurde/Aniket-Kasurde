@@ -17,7 +17,7 @@ I'm transitioning into an SRE/DevOps role and building hands-on infrastructure p
 - Jenkins
 - AWS  AWS (EC2, EKS, S3, EBS, ALB, Auto Scaling, VPC, Security Groups, IAM)
 - Git & GitHub
-- Monitoring (SolarWinds)
+- Monitoring (SolarWinds, Prometheus, Grafana)
 
 ---
 
