@@ -29,15 +29,6 @@ End-to-end CI/CD pipeline using Jenkins, Docker, ECR and EKS
 🔹 Infrastructure Monitoring System (Prometheus + Grafana)  
 Infrastructure monitoring and alerting system using Prometheus, Node Exporter, Grafana, and Alertmanager.
 
-
----
-
-## 📚 Currently Learning
-
-- Terraform advanced modules
-- Kubernetes production setups
-- Observability stack (Prometheus + Grafana)
-
 ---
 
 ## 📫 Connect with me
